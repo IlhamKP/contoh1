@@ -1,24 +1,23 @@
+import React from 'react';
 import logo from './logo.svg';
 import './App.css';
+import SubmitButton from './component/SubmitButton';
+import Navbar from './component/Navbar'; 
+import Judul from './component/Judul';
+import TabelK from './component/TabelK';
 
 function App() {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+    <div className='App'>
+    <Navbar /> 
+    <div className="content">
+        <header className="App-bg">
+          <Judul />
+           <TabelK />
+          <SubmitButton />
+        </header>
     </div>
+      </div>
   );
 }
 
